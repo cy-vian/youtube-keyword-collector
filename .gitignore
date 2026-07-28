@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# this repo is the deployed Streamlit app only — the CLI research tool,
+# seed list, and query strategy stay local and are not pushed
+youtube_collector.py
+ownership.py
+seeds.csv
+queries.txt
+README.md
+
+# collected research data / generated outputs — not source code, kept local
+master.csv
+ownership.csv
+*.xlsx
